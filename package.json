@@ -1,0 +1,28 @@
+{
+  "name": "@poc/source",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev:web": "nx serve points-calculator",
+    "dev:mobile": "nx start mobile",
+    "build:web": "nx build points-calculator",
+    "mobile:ios": "nx run mobile:run-ios",
+    "mobile:android": "nx run mobile:run-android"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "@rspack/cli": "^1.7.11",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/webpack-env": "^1.18.8",
+    "autoprefixer": "^10.4.27",
+    "css-loader": "^7.1.4",
+    "html-webpack-plugin": "^5.6.6",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.4",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3"
+  }
+}

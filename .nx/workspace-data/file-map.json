@@ -1,0 +1,174 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.6.3",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "README.md",
+        "hash": "11866602832382794463"
+      },
+      {
+        "file": ".DS_Store",
+        "hash": "7753266809576339698"
+      },
+      {
+        "file": "nx.json",
+        "hash": "15868983291774384323"
+      },
+      {
+        "file": "package.json",
+        "hash": "13469862898303094924"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "11932882928743449468"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "6775889657612670097"
+      }
+    ],
+    "projectFileMap": {
+      "mobile": [
+        {
+          "file": "apps/mobile/.expo/README.md",
+          "hash": "3221542717158311548"
+        },
+        {
+          "file": "apps/mobile/.expo/devices.json",
+          "hash": "9079673538751451102"
+        },
+        {
+          "file": "apps/mobile/app.json",
+          "hash": "9406743939693493869"
+        },
+        {
+          "file": "apps/mobile/babel.config.js",
+          "hash": "3398624582705080831"
+        },
+        {
+          "file": "apps/mobile/global.css",
+          "hash": "2172668849966456987"
+        },
+        {
+          "file": "apps/mobile/index.js",
+          "hash": "5563954254103910728"
+        },
+        {
+          "file": "apps/mobile/metro.config.js",
+          "hash": "13317710178183491992"
+        },
+        {
+          "file": "apps/mobile/nativewind-env.d.ts",
+          "hash": "16847716270646474250"
+        },
+        {
+          "file": "apps/mobile/package.json",
+          "hash": "12882957323134366588",
+          "deps": [
+            "npm:@babel/core",
+            "npm:@react-native-community/cli",
+            "npm:@react-native/metro-config",
+            "npm:tailwindcss",
+            "npm:typescript",
+            "npm:@callstack/repack",
+            "npm:expo",
+            "npm:nativewind",
+            "npm:react",
+            "npm:react-native",
+            "npm:react-native-reanimated"
+          ]
+        },
+        {
+          "file": "apps/mobile/project.json",
+          "hash": "11513825380306567418"
+        },
+        {
+          "file": "apps/mobile/rspack.config.mjs",
+          "hash": "11476016686566116345"
+        },
+        {
+          "file": "apps/mobile/src/App.tsx",
+          "hash": "10936916072066649038"
+        },
+        {
+          "file": "apps/mobile/src/types/remote.d.ts",
+          "hash": "8322827372110399965"
+        },
+        {
+          "file": "apps/mobile/tailwind.config.js",
+          "hash": "10025572526443199449"
+        },
+        {
+          "file": "apps/mobile/tsconfig.json",
+          "hash": "13354667176562422547"
+        }
+      ],
+      "points-calculator": [
+        {
+          "file": "apps/points-calculator/index.html",
+          "hash": "10781879526356697862"
+        },
+        {
+          "file": "apps/points-calculator/package.json",
+          "hash": "10535300539108950518",
+          "deps": [
+            "npm:@nx/react",
+            "npm:@nx/rspack",
+            "npm:@rspack/core",
+            "npm:@module-federation/enhanced@0.6.16",
+            "npm:tailwindcss",
+            "npm:postcss",
+            "npm:autoprefixer",
+            "npm:typescript",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/points-calculator/postcss.config.js",
+          "hash": "11360490016649979777"
+        },
+        {
+          "file": "apps/points-calculator/project.json",
+          "hash": "13178961519093610134"
+        },
+        {
+          "file": "apps/points-calculator/rspack.config.ts",
+          "hash": "8661191841859475707"
+        },
+        {
+          "file": "apps/points-calculator/src/components/Calculator.tsx",
+          "hash": "12414052457695420792"
+        },
+        {
+          "file": "apps/points-calculator/src/lib/calculator.ts",
+          "hash": "6207707947474298347"
+        },
+        {
+          "file": "apps/points-calculator/src/main.tsx",
+          "hash": "10319171215184503116"
+        },
+        {
+          "file": "apps/points-calculator/src/styles.css",
+          "hash": "2172668849966456987"
+        },
+        {
+          "file": "apps/points-calculator/tailwind.config.js",
+          "hash": "15037734424818595212"
+        },
+        {
+          "file": "apps/points-calculator/tsconfig.json",
+          "hash": "11841864714996013994"
+        },
+        {
+          "file": "apps/points-calculator/webpack.config.js",
+          "hash": "6053249464329697681"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "1425668840332161733"
+}

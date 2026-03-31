@@ -1,0 +1,22 @@
+{
+  "name": "points-calculator",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/points-calculator/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nx/rspack:rspack",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/points-calculator",
+        "rspackConfig": "apps/points-calculator/rspack.config.ts"
+      }
+    },
+    "serve": {
+      "executor": "@nx/rspack:dev-server",
+      "options": {
+        "buildTarget": "points-calculator:build"
+      }
+    }
+  }
+}

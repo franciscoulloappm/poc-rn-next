@@ -1,0 +1,334 @@
+{
+  "apps/mobile": {
+    "root": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.executor": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.options": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.metadata": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.options.script": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.metadata.scriptContent": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.android.metadata.runCommand": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.executor": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.options": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.metadata": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.options.script": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.metadata.scriptContent": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.ios.metadata.runCommand": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "apps/mobile/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.executor": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.options": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.start.options.command": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-ios": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-ios.executor": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-ios.options": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-ios.options.command": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-android": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-android.executor": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-android.options": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.run-android.options.command": [
+      "apps/mobile/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/points-calculator": {
+    "root": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/points-calculator/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.rspackConfig": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/points-calculator/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}
