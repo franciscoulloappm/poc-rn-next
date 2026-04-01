@@ -1,29 +1,25 @@
 import React, { Suspense } from 'react';
-import { SafeAreaView, View, Text, ActivityIndicator } from 'react-native';
+import { SafeAreaView, View, Text, ScrollView, ActivityIndicator, StyleSheet } from 'react-native';
 
 const RemoteCalculator = React.lazy(() => import('pointsCalculator/Calculator'));
 
 function LoadingState() {
   return (
-    <View className="flex-1 justify-center items-center">
+    <View style={styles.centered}>
       <ActivityIndicator size="large" color="#2563eb" />
-      <Text className="mt-4 text-gray-600">Loading calculator...</Text>
-      <Text className="mt-2 text-xs text-gray-500">Module Federation</Text>
+      <Text style={styles.loadingText}>Loading calculator...</Text>
+      <Text style={styles.loadingSubtext}>Module Federation</Text>
     </View>
   );
 }
 
 function ErrorState({ message }: { message: string }) {
   return (
-    <View className="flex-1 justify-center items-center p-6">
-      <View className="bg-red-50 p-6 rounded-lg border border-red-200 max-w-md">
-        <Text className="text-red-600 font-semibold text-lg mb-2">
-          Failed to Load Remote Component
-        </Text>
-        <Text className="text-red-500 text-sm mb-4">{message}</Text>
-        <Text className="text-gray-600 text-xs">
-          Make sure the React SPA is running on localhost:3000
-        </Text>
+    <View style={styles.centered}>
+      <View style={styles.errorBox}>
+        <Text style={styles.errorTitle}>Failed to Load Remote Component</Text>
+        <Text style={styles.errorMessage}>{message}</Text>
+        <Text style={styles.errorHint}>Make sure the React SPA is running on localhost:3000</Text>
       </View>
     </View>
   );
@@ -49,23 +45,34 @@ class ErrorBoundary extends React.Component<
 
 export default function App() {
   return (
-    <SafeAreaView className="flex-1 bg-gray-100">
-      <View className="bg-blue-600 p-4">
-        <Text className="text-white text-lg font-bold text-center">
-          Points Calculator
-        </Text>
-        <Text className="text-blue-100 text-xs text-center mt-1">
-          Loaded via Module Federation
-        </Text>
+    <SafeAreaView style={styles.container}>
+      <View style={styles.header}>
+        <Text style={styles.headerTitle}>Points Calculator</Text>
+        <Text style={styles.headerSubtitle}>Loaded via Module Federation</Text>
       </View>
-
-      <View className="flex-1 p-4">
+      <ScrollView style={styles.content} contentContainerStyle={styles.contentContainer}>
         <ErrorBoundary>
           <Suspense fallback={<LoadingState />}>
             <RemoteCalculator />
           </Suspense>
         </ErrorBoundary>
-      </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
+
+const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: '#f3f4f6' },
+  header: { backgroundColor: '#2563eb', paddingHorizontal: 16, paddingVertical: 16 },
+  headerTitle: { color: '#ffffff', fontSize: 18, fontWeight: 'bold', textAlign: 'center' },
+  headerSubtitle: { color: '#bfdbfe', fontSize: 12, textAlign: 'center', marginTop: 4 },
+  content: { flex: 1 },
+  contentContainer: { padding: 16 },
+  centered: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24 },
+  loadingText: { marginTop: 16, color: '#4b5563' },
+  loadingSubtext: { marginTop: 8, fontSize: 12, color: '#9ca3af' },
+  errorBox: { backgroundColor: '#fef2f2', padding: 24, borderRadius: 8, borderWidth: 1, borderColor: '#fecaca' },
+  errorTitle: { color: '#dc2626', fontWeight: '600', fontSize: 16, marginBottom: 8 },
+  errorMessage: { color: '#ef4444', fontSize: 14, marginBottom: 12 },
+  errorHint: { color: '#6b7280', fontSize: 12 },
+});

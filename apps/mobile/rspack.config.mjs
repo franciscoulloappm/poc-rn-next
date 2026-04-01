@@ -1,15 +1,15 @@
-import path from 'path';
 import { fileURLToPath } from 'url';
 import * as Repack from '@callstack/repack';
-import { ModuleFederationPlugin } from '@module-federation/enhanced/rspack';
+import { ExpoModulesPlugin } from '@callstack/repack-plugin-expo-modules';
+import { NativeWindPlugin } from '@callstack/repack-plugin-nativewind';
+import { ReanimatedPlugin } from '@callstack/repack-plugin-reanimated';
 
 const __dirname = fileURLToPath(new URL('.', import.meta.url));
 
 export default (env) => {
-  const { platform, mode, devServer } = env;
+  const { platform } = env;
 
   return {
-    mode,
     context: __dirname,
     entry: './index.js',
     resolve: {
@@ -22,26 +22,18 @@ export default (env) => {
       ],
     },
     plugins: [
-      new Repack.RepackPlugin({
-        platform,
-        devServer,
-      }),
-      new ModuleFederationPlugin({
+      new Repack.RepackPlugin(),
+      new ExpoModulesPlugin(),
+      new NativeWindPlugin(),
+      new ReanimatedPlugin(),
+      new Repack.plugins.ModuleFederationPlugin({
         name: 'mobileHost',
         remotes: {
           pointsCalculator: `pointsCalculator@http://localhost:3000/remoteEntry.js`,
         },
         shared: {
-          react: {
-            singleton: true,
-            requiredVersion: '^18.3.0',
-            eager: true,
-          },
-          'react-native': {
-            singleton: true,
-            requiredVersion: '^0.76.0',
-            eager: true,
-          },
+          react: Repack.Federated.SHARED_REACT,
+          'react-native': Repack.Federated.SHARED_REACT_NATIVE,
         },
       }),
     ],

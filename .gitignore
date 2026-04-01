@@ -137,4 +137,4 @@ buck-out/
 /ios/Pods/
 
 # Nx
-.nx/cache
+.nx/
